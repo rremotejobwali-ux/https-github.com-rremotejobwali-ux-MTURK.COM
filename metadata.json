@@ -1,0 +1,5 @@
+{
+  "name": "MTURK.COM",
+  "description": "A robust micro-tasking marketplace connecting requesters with workers. Features AI-assisted task creation, real-time dashboards, and a complete workflow from posting to payment.",
+  "requestFramePermissions": []
+}
